@@ -1,9 +1,9 @@
 cask "super-productivity" do
   arch arm: "arm64", intel: "x64"
 
-  version "18.12.0"
-  sha256 arm:   "1d15de1322b6efc2833bd7496186f5d9ce3dcdb58a09c9e4d33e71f5131c3ccc",
-         intel: "30fe9d3eff9a96f6870dd718f7275b2424a34955a87695f696382f0c04173658"
+  version "18.12.1"
+  sha256 arm:   "caa234648378f20b4dce27926a52e3ad6b0b1cd18110cc3766d5ca7201f52889",
+         intel: "c971d55f6e574b40318946e2b4797cf6692c7611aab232114d1c94d22962c7fb"
 
   url "https://github.com/johannesjo/super-productivity/releases/download/v#{version}/superProductivity-#{arch}.dmg",
       verified: "github.com/johannesjo/super-productivity/"
